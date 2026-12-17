@@ -76,6 +76,24 @@ Started from zero. Documenting everything as I go.
 - [Hacker Holidays Day 12](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/hacker-holidays-day12.md) - WMI persistence forensics, base64 + DEFLATE payload extraction, .NET binary decompilation
 - [Hacker Holidays Day 13](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/hacker-holidays-day13.md) - Indirect prompt injection, AI agent tool abuse, override exploitation, double base64 decoding
 - [Hacker Holidays Day 14](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/hacker-holidays-day14.md) - KAPE triage, NT hash cracking, DPAPI decryption, Chrome saved password extraction, VeraCrypt container, PDF OCR
+
+### Advent of Cyber 2026
+- [Day 1: Who's Home?](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day1.md) - Local Users and Groups, Event Viewer, Event ID 4720/4624, account auditing
+- [Day 2: Key Under the Mat](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day2.md) - Password cracking patterns, credential stuffing, OSINT password guessing, MFA
+- [Day 3: Gone Phishing](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day3.md) - Phishing red flags, lookalike domains, link/sender verification, social engineering
+- [Day 4: /home Alone](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day4.md) - CGI script analysis, stdin keyword filtering, source code review
+- [Day 5: Open House](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day5.md) - robots.txt enumeration, PDF metadata extraction, exiftool
+- [Day 6: hLLM Alone](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day6.md) - LLM token prediction, typosquatting, phishing verification
+- [Day 7: Home (Page) Alone](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day7.md) - HTML inspection, CSS fundamentals, user-agent strings
+- [Day 8: Behind Every Door](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day8.md) - gobuster directory brute force, .env file leak, CMS credentials
+- [Day 9: Next Door Neighbour](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day9.md) - IDOR, user ID enumeration, broken access control
+- [Day 10: Let Myself In](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day10.md) - SQL injection, authentication bypass, MySQL comment tricks
+- [Day 11: Say the Magic Words](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day11.md) - Prompt injection, LLM jailbreak, secret extraction
+- [Day 12: Last Cookie Standing](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day12.md) - Race condition, concurrent requests, duplicate token issuance
+- [Day 13: Neighbourhood Watch](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day13.md) - SIEM log analysis, detection rules, incident triage
+- [Day 14: The Pickpocket](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day14.md) - Credential exposure, browser saved passwords, vault lock check
+- [Day 15: Who Turned Out the Lights?](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day15.md) - Packet capture analysis, HTTP basic auth, admin endpoint abuse
+- [Day 16: Footprints in the Snow](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day16.md) - SSH authentication, Hydra brute-force concepts, auth.log forensic analysis
   
 ### OWASP
 - [OWASP Top 10 2025: IAAA Failures](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/owasp-iaaa-failures.md) - Broken access control, authentication failures, logging failures
