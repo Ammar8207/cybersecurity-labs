@@ -94,6 +94,8 @@ Started from zero. Documenting everything as I go.
 - [Day 14: The Pickpocket](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day14.md) - Credential exposure, browser saved passwords, vault lock check
 - [Day 15: Who Turned Out the Lights?](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day15.md) - Packet capture analysis, HTTP basic auth, admin endpoint abuse
 - [Day 16: Footprints in the Snow](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day16.md) - SSH authentication, Hydra brute-force concepts, auth.log forensic analysis
+- [Day 17: Unwrap the Evidence](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day17.md) - File signature repair, EXIF/GPS metadata, strings/binwalk, hidden zip extraction
+- [Day 18: Homemade](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day18.md) - ClickFix phishing, LOLBins (certutil, schtasks), fileless PowerShell execution, Sysmon analysis
   
 ### OWASP
 - [OWASP Top 10 2025: IAAA Failures](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/owasp-iaaa-failures.md) - Broken access control, authentication failures, logging failures
