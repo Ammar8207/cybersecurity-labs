@@ -96,6 +96,10 @@ Started from zero. Documenting everything as I go.
 - [Day 16: Footprints in the Snow](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day16.md) - SSH authentication, Hydra brute-force concepts, auth.log forensic analysis
 - [Day 17: Unwrap the Evidence](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day17.md) - File signature repair, EXIF/GPS metadata, strings/binwalk, hidden zip extraction
 - [Day 18: Homemade](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day18.md) - ClickFix phishing, LOLBins (certutil, schtasks), fileless PowerShell execution, Sysmon analysis
+- [Day 19: Battle Plan](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day19.md) - Red team scope and authorisation, attacker loop methodology, reversible proof of impact, security finding reporting
+- [Day 20: Casing the Joint](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day20.md) - nmap port scanning, banner grabbing, UDP beacon, port knocking
+- [Day 21: Top of the Stairs](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day21.md) - sudo CVE-2025-32463, chroot exploit, privilege escalation
+- [Day 22: Booby-Trapped Invite](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/advent-cyber-day22.md) - Indirect prompt injection, LLM agent exploitation, calendar/email poisoning
   
 ### OWASP
 - [OWASP Top 10 2025: IAAA Failures](https://github.com/Ammar8207/cybersecurity-labs/blob/main/thm/owasp-iaaa-failures.md) - Broken access control, authentication failures, logging failures
