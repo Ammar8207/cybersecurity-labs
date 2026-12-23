@@ -1,6 +1,7 @@
 # Cybersecurity Labs & Writeups
 Started from zero. Documenting everything as I go.
 
+## HackTheBox
 
 ### Tier 0
 - [Meow](https://github.com/Ammar8207/cybersecurity-labs/blob/main/htb/meow.md) - Telnet, default credentials
